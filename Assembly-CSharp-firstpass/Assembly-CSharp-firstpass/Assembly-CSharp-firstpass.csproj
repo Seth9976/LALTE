@@ -1,0 +1,604 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B60D2B7A-C8B1-4320-84D7-CF6594D434DE}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp-firstpass</RootNamespace>
+    <AssemblyName>Assembly-CSharp-firstpass</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System">
+      <HintPath>..\..\..\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>..\..\..\UnityEngine.AIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\..\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>..\..\..\UnityEngine.DirectorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\..\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>..\..\..\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\..\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\..\UnityEngine.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BackgroundColorAttribute.cs" />
+    <Compile Include="FEasing.cs" />
+    <Compile Include="FHierarchyIcons.cs" />
+    <Compile Include="FIMSpace\Basics\EFUpdateClock.cs" />
+    <Compile Include="FIMSpace\Basics\FAnimationClips.cs" />
+    <Compile Include="FIMSpace\Basics\FAnimator.cs" />
+    <Compile Include="FIMSpace\FAnimatorMethods.cs" />
+    <Compile Include="FIMSpace\FColorMethods.cs" />
+    <Compile Include="FIMSpace\FDebug.cs" />
+    <Compile Include="FIMSpace\FEditor\FEditor_StylesIn.cs" />
+    <Compile Include="FIMSpace\FEditor_OneShotLog.cs" />
+    <Compile Include="FIMSpace\FEngineering.cs" />
+    <Compile Include="FIMSpace\FImp_ColliderData_Base.cs" />
+    <Compile Include="FIMSpace\FImp_ColliderData_Box.cs" />
+    <Compile Include="FIMSpace\FImp_ColliderData_Capsule.cs" />
+    <Compile Include="FIMSpace\FImp_ColliderData_Mesh.cs" />
+    <Compile Include="FIMSpace\FImp_ColliderData_Sphere.cs" />
+    <Compile Include="FIMSpace\FLogicMethods.cs" />
+    <Compile Include="FIMSpace\FSpine\FSpineAnimator.cs" />
+    <Compile Include="FIMSpace\FSpine\FSpineBoneConnector.cs" />
+    <Compile Include="FIMSpace\FSpine\FSpine_DrawSkeleton.cs" />
+    <Compile Include="FIMSpace\FSpine\FSpine_Reference.cs" />
+    <Compile Include="FIMSpace\FSpine\SpineAnimatorQueuer.cs" />
+    <Compile Include="FIMSpace\FSpine\SpineAnimator_FixIKControlledBones.cs" />
+    <Compile Include="FIMSpace\FStringMethods.cs" />
+    <Compile Include="FIMSpace\FTransformMethods.cs" />
+    <Compile Include="FIMSpace\FVectorMethods.cs" />
+    <Compile Include="FPD_FoldableAttribute.cs" />
+    <Compile Include="FPD_HeaderAttribute.cs" />
+    <Compile Include="FPD_HideOnBoolAttribute.cs" />
+    <Compile Include="FPD_HorizontalLineAttribute.cs" />
+    <Compile Include="FPD_IndentAttribute.cs" />
+    <Compile Include="FPD_LayersAttribute.cs" />
+    <Compile Include="FPD_MinMaxSliderAttribute.cs" />
+    <Compile Include="FPD_OverridableFloatAttribute.cs" />
+    <Compile Include="FPD_PercentageAttribute.cs" />
+    <Compile Include="FPD_SuffixAttribute.cs" />
+    <Compile Include="FPD_TabAttribute.cs" />
+    <Compile Include="FPD_WidthAttribute.cs" />
+    <Compile Include="IFHierarchyIcon.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RootMotion\AvatarUtility.cs" />
+    <Compile Include="RootMotion\Axis.cs" />
+    <Compile Include="RootMotion\AxisTools.cs" />
+    <Compile Include="RootMotion\Baker.cs" />
+    <Compile Include="RootMotion\BakerHumanoidQT.cs" />
+    <Compile Include="RootMotion\BakerMuscle.cs" />
+    <Compile Include="RootMotion\BakerTransform.cs" />
+    <Compile Include="RootMotion\BakerUtilities.cs" />
+    <Compile Include="RootMotion\BipedLimbOrientations.cs" />
+    <Compile Include="RootMotion\BipedNaming.cs" />
+    <Compile Include="RootMotion\BipedReferences.cs" />
+    <Compile Include="RootMotion\Comments.cs" />
+    <Compile Include="RootMotion\DemoGUIMessage.cs" />
+    <Compile Include="RootMotion\Demos\Navigator.cs" />
+    <Compile Include="RootMotion\FinalIK\AimController.cs" />
+    <Compile Include="RootMotion\FinalIK\AimIK.cs" />
+    <Compile Include="RootMotion\FinalIK\AimPoser.cs" />
+    <Compile Include="RootMotion\FinalIK\Amplifier.cs" />
+    <Compile Include="RootMotion\FinalIK\ArmIK.cs" />
+    <Compile Include="RootMotion\FinalIK\BipedIK.cs" />
+    <Compile Include="RootMotion\FinalIK\BipedIKSolvers.cs" />
+    <Compile Include="RootMotion\FinalIK\BodyTilt.cs" />
+    <Compile Include="RootMotion\FinalIK\CCDIK.cs" />
+    <Compile Include="RootMotion\FinalIK\Constraint.cs" />
+    <Compile Include="RootMotion\FinalIK\ConstraintPosition.cs" />
+    <Compile Include="RootMotion\FinalIK\ConstraintPositionOffset.cs" />
+    <Compile Include="RootMotion\FinalIK\ConstraintRotation.cs" />
+    <Compile Include="RootMotion\FinalIK\ConstraintRotationOffset.cs" />
+    <Compile Include="RootMotion\FinalIK\Constraints.cs" />
+    <Compile Include="RootMotion\FinalIK\EditorIK.cs" />
+    <Compile Include="RootMotion\FinalIK\FABRIK.cs" />
+    <Compile Include="RootMotion\FinalIK\FABRIKChain.cs" />
+    <Compile Include="RootMotion\FinalIK\FABRIKRoot.cs" />
+    <Compile Include="RootMotion\FinalIK\FBBIKArmBending.cs" />
+    <Compile Include="RootMotion\FinalIK\FBBIKHeadEffector.cs" />
+    <Compile Include="RootMotion\FinalIK\FBIKChain.cs" />
+    <Compile Include="RootMotion\FinalIK\Finger.cs" />
+    <Compile Include="RootMotion\FinalIK\FingerRig.cs" />
+    <Compile Include="RootMotion\FinalIK\FullBodyBipedChain.cs" />
+    <Compile Include="RootMotion\FinalIK\FullBodyBipedEffector.cs" />
+    <Compile Include="RootMotion\FinalIK\FullBodyBipedIK.cs" />
+    <Compile Include="RootMotion\FinalIK\GenericPoser.cs" />
+    <Compile Include="RootMotion\FinalIK\Grounder.cs" />
+    <Compile Include="RootMotion\FinalIK\GrounderBipedIK.cs" />
+    <Compile Include="RootMotion\FinalIK\GrounderFBBIK.cs" />
+    <Compile Include="RootMotion\FinalIK\GrounderIK.cs" />
+    <Compile Include="RootMotion\FinalIK\GrounderQuadruped.cs" />
+    <Compile Include="RootMotion\FinalIK\GrounderVRIK.cs" />
+    <Compile Include="RootMotion\FinalIK\Grounding.cs" />
+    <Compile Include="RootMotion\FinalIK\HandPoser.cs" />
+    <Compile Include="RootMotion\FinalIK\HitReaction.cs" />
+    <Compile Include="RootMotion\FinalIK\HitReactionVRIK.cs" />
+    <Compile Include="RootMotion\FinalIK\IK.cs" />
+    <Compile Include="RootMotion\FinalIK\IKConstraintBend.cs" />
+    <Compile Include="RootMotion\FinalIK\IKEffector.cs" />
+    <Compile Include="RootMotion\FinalIK\IKExecutionOrder.cs" />
+    <Compile Include="RootMotion\FinalIK\IKMapping.cs" />
+    <Compile Include="RootMotion\FinalIK\IKMappingBone.cs" />
+    <Compile Include="RootMotion\FinalIK\IKMappingLimb.cs" />
+    <Compile Include="RootMotion\FinalIK\IKMappingSpine.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolver.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverAim.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverArm.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverCCD.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverFABRIK.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverFABRIKRoot.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverFullBody.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverFullBodyBiped.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverHeuristic.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverLeg.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverLimb.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverLookAt.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverTrigonometric.cs" />
+    <Compile Include="RootMotion\FinalIK\IKSolverVR.cs" />
+    <Compile Include="RootMotion\FinalIK\Inertia.cs" />
+    <Compile Include="RootMotion\FinalIK\InteractionEffector.cs" />
+    <Compile Include="RootMotion\FinalIK\InteractionLookAt.cs" />
+    <Compile Include="RootMotion\FinalIK\InteractionObject.cs" />
+    <Compile Include="RootMotion\FinalIK\InteractionSystem.cs" />
+    <Compile Include="RootMotion\FinalIK\InteractionTarget.cs" />
+    <Compile Include="RootMotion\FinalIK\InteractionTrigger.cs" />
+    <Compile Include="RootMotion\FinalIK\LegIK.cs" />
+    <Compile Include="RootMotion\FinalIK\LimbIK.cs" />
+    <Compile Include="RootMotion\FinalIK\LookAtController.cs" />
+    <Compile Include="RootMotion\FinalIK\LookAtIK.cs" />
+    <Compile Include="RootMotion\FinalIK\OffsetModifier.cs" />
+    <Compile Include="RootMotion\FinalIK\OffsetModifierVRIK.cs" />
+    <Compile Include="RootMotion\FinalIK\OffsetPose.cs" />
+    <Compile Include="RootMotion\FinalIK\PenetrationAvoidance.cs" />
+    <Compile Include="RootMotion\FinalIK\Poser.cs" />
+    <Compile Include="RootMotion\FinalIK\RagdollUtility.cs" />
+    <Compile Include="RootMotion\FinalIK\Recoil.cs" />
+    <Compile Include="RootMotion\FinalIK\RotationLimit.cs" />
+    <Compile Include="RootMotion\FinalIK\RotationLimitAngle.cs" />
+    <Compile Include="RootMotion\FinalIK\RotationLimitHinge.cs" />
+    <Compile Include="RootMotion\FinalIK\RotationLimitPolygonal.cs" />
+    <Compile Include="RootMotion\FinalIK\RotationLimitSpline.cs" />
+    <Compile Include="RootMotion\FinalIK\ShoulderRotator.cs" />
+    <Compile Include="RootMotion\FinalIK\TrigonometricIK.cs" />
+    <Compile Include="RootMotion\FinalIK\TwistRelaxer.cs" />
+    <Compile Include="RootMotion\FinalIK\VRIK.cs" />
+    <Compile Include="RootMotion\FinalIK\VRIKCalibrator.cs" />
+    <Compile Include="RootMotion\FinalIK\VRIKLODController.cs" />
+    <Compile Include="RootMotion\FinalIK\VRIKRootController.cs" />
+    <Compile Include="RootMotion\GenericBaker.cs" />
+    <Compile Include="RootMotion\Hierarchy.cs" />
+    <Compile Include="RootMotion\HumanoidBaker.cs" />
+    <Compile Include="RootMotion\InspectorComment.cs" />
+    <Compile Include="RootMotion\Interp.cs" />
+    <Compile Include="RootMotion\InterpolationMode.cs" />
+    <Compile Include="RootMotion\LargeHeader.cs" />
+    <Compile Include="RootMotion\LayerMaskExtensions.cs" />
+    <Compile Include="RootMotion\QuaTools.cs" />
+    <Compile Include="RootMotion\Singleton.cs" />
+    <Compile Include="RootMotion\SolverManager.cs" />
+    <Compile Include="RootMotion\TQ.cs" />
+    <Compile Include="RootMotion\TriggerEventBroadcaster.cs" />
+    <Compile Include="RootMotion\V3Tools.cs" />
+    <Compile Include="RootMotion\Warning.cs" />
+    <Compile Include="SGInteropHelpers.cs" />
+    <Compile Include="SGSteamCallback.cs" />
+    <Compile Include="Valve\Interop\NativeEntrypoints.cs" />
+    <Compile Include="Valve\Steamworks\AddAppDependencyResult_t.cs" />
+    <Compile Include="Valve\Steamworks\AddUGCDependencyResult_t.cs" />
+    <Compile Include="Valve\Steamworks\AppProofOfPurchaseKeyResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\AssociateWithClanResult_t.cs" />
+    <Compile Include="Valve\Steamworks\AudioPlayback_Status.cs" />
+    <Compile Include="Valve\Steamworks\AvatarImageLoaded_t.cs" />
+    <Compile Include="Valve\Steamworks\CAddAppDependencyResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CAddUGCDependencyResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CallbackMsg_t.cs" />
+    <Compile Include="Valve\Steamworks\CAssociateWithClanResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CCallback.cs" />
+    <Compile Include="Valve\Steamworks\CCallbackBase.cs" />
+    <Compile Include="Valve\Steamworks\CCallResult.cs" />
+    <Compile Include="Valve\Steamworks\CCheckFileSignature_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CClanOfficerListResponse_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CComputeNewPlayerCompatibilityResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CCreateItemResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CDeleteItemResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CEncryptedAppTicketResponse_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CFileDetailsResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CFriendsEnumerateFollowingList_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CFriendsGetFollowerCount_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CFriendsIsFollowing_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGetAppDependenciesResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGetUserItemVoteResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGlobalAchievementPercentagesReady_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGlobalStatsReceived_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGSReputation_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGSStatsReceived_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CGSStatsStored_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CheckFileSignature_t.cs" />
+    <Compile Include="Valve\Steamworks\CHTML_BrowserReady_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CJoinClanChatRoomCompletionResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\ClanOfficerListResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\CLeaderboardFindResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CLeaderboardScoresDownloaded_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CLeaderboardScoreUploaded_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CLeaderboardUGCSet_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\ClientGameServerDeny_t.cs" />
+    <Compile Include="Valve\Steamworks\CLobbyCreated_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CLobbyEnter_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CLobbyMatchList_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CNumberOfCurrentPlayers_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\ComputeNewPlayerCompatibilityResult_t.cs" />
+    <Compile Include="Valve\Steamworks\ControllerAnalogActionData_t.cs" />
+    <Compile Include="Valve\Steamworks\ControllerDigitalActionData_t.cs" />
+    <Compile Include="Valve\Steamworks\ControllerMotionData_t.cs" />
+    <Compile Include="Valve\Steamworks\CreateItemResult_t.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageDeletePublishedFileResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageDownloadUGCResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageEnumeratePublishedFilesByUserActionResult_t_Ca.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageEnumerateUserPublishedFilesResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageEnumerateUserSubscribedFilesResult_t_CallResul.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageEnumerateWorkshopFilesResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageFileReadAsyncComplete_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageFileShareResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageFileWriteAsyncComplete_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageGetPublishedFileDetailsResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageGetPublishedItemVoteDetailsResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStoragePublishFileProgress_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageSetUserPublishedFileActionResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageSubscribePublishedFileResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageUnsubscribePublishedFileResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageUpdatePublishedFileResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoteStorageUpdateUserPublishedItemVoteResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoveAppDependencyResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CRemoveUGCDependencyResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSetPersonaNameResponse_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSetUserItemVoteResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CStartPlaytimeTrackingResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSteamAPIContext.cs" />
+    <Compile Include="Valve\Steamworks\CSteamAppList.cs" />
+    <Compile Include="Valve\Steamworks\CSteamApps.cs" />
+    <Compile Include="Valve\Steamworks\CSteamClient.cs" />
+    <Compile Include="Valve\Steamworks\CSteamController.cs" />
+    <Compile Include="Valve\Steamworks\CSteamFriends.cs" />
+    <Compile Include="Valve\Steamworks\CSteamGameServer.cs" />
+    <Compile Include="Valve\Steamworks\CSteamGameServerStats.cs" />
+    <Compile Include="Valve\Steamworks\CSteamHTMLSurface.cs" />
+    <Compile Include="Valve\Steamworks\CSteamHTTP.cs" />
+    <Compile Include="Valve\Steamworks\CSteamID.cs" />
+    <Compile Include="Valve\Steamworks\CSteamInventory.cs" />
+    <Compile Include="Valve\Steamworks\CSteamInventoryEligiblePromoItemDefIDs_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSteamInventoryRequestPricesResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSteamInventoryStartPurchaseResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMatchmaking.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMatchmakingPingResponse.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMatchmakingPlayersResponse.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMatchmakingRulesResponse.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMatchmakingServerListResponse.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMatchmakingServers.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMusic.cs" />
+    <Compile Include="Valve\Steamworks\CSteamMusicRemote.cs" />
+    <Compile Include="Valve\Steamworks\CSteamNetworking.cs" />
+    <Compile Include="Valve\Steamworks\CSteamParentalSettings.cs" />
+    <Compile Include="Valve\Steamworks\CSteamRemoteStorage.cs" />
+    <Compile Include="Valve\Steamworks\CSteamScreenshots.cs" />
+    <Compile Include="Valve\Steamworks\CSteamUGC.cs" />
+    <Compile Include="Valve\Steamworks\CSteamUGCQueryCompleted_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSteamUser.cs" />
+    <Compile Include="Valve\Steamworks\CSteamUserStats.cs" />
+    <Compile Include="Valve\Steamworks\CSteamUtils.cs" />
+    <Compile Include="Valve\Steamworks\CSteamVideo.cs" />
+    <Compile Include="Valve\Steamworks\CStopPlaytimeTrackingResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CStoreAuthURLResponse_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CSubmitItemUpdateResult_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CUserFavoriteItemsListChanged_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\CUserStatsReceived_t_Callback.cs" />
+    <Compile Include="Valve\Steamworks\CUserStatsReceived_t_CallResult.cs" />
+    <Compile Include="Valve\Steamworks\DeleteItemResult_t.cs" />
+    <Compile Include="Valve\Steamworks\DlcInstalled_t.cs" />
+    <Compile Include="Valve\Steamworks\DownloadClanActivityCountsResult_t.cs" />
+    <Compile Include="Valve\Steamworks\DownloadItemResult_t.cs" />
+    <Compile Include="Valve\Steamworks\EAccountType.cs" />
+    <Compile Include="Valve\Steamworks\EAppOwnershipFlags.cs" />
+    <Compile Include="Valve\Steamworks\EAppReleaseState.cs" />
+    <Compile Include="Valve\Steamworks\EAppType.cs" />
+    <Compile Include="Valve\Steamworks\EAuthSessionResponse.cs" />
+    <Compile Include="Valve\Steamworks\EBeginAuthSessionResult.cs" />
+    <Compile Include="Valve\Steamworks\EBroadcastUploadResult.cs" />
+    <Compile Include="Valve\Steamworks\EChatEntryType.cs" />
+    <Compile Include="Valve\Steamworks\EChatMemberStateChange.cs" />
+    <Compile Include="Valve\Steamworks\EChatRoomEnterResponse.cs" />
+    <Compile Include="Valve\Steamworks\EChatSteamIDInstanceFlags.cs" />
+    <Compile Include="Valve\Steamworks\ECheckFileSignature.cs" />
+    <Compile Include="Valve\Steamworks\EControllerActionOrigin.cs" />
+    <Compile Include="Valve\Steamworks\EControllerSource.cs" />
+    <Compile Include="Valve\Steamworks\EControllerSourceMode.cs" />
+    <Compile Include="Valve\Steamworks\EDenyReason.cs" />
+    <Compile Include="Valve\Steamworks\EFailureType.cs" />
+    <Compile Include="Valve\Steamworks\EFriendFlags.cs" />
+    <Compile Include="Valve\Steamworks\EFriendRelationship.cs" />
+    <Compile Include="Valve\Steamworks\EGamepadTextInputLineMode.cs" />
+    <Compile Include="Valve\Steamworks\EGamepadTextInputMode.cs" />
+    <Compile Include="Valve\Steamworks\EHTMLKeyModifiers.cs" />
+    <Compile Include="Valve\Steamworks\EHTMLMouseButton.cs" />
+    <Compile Include="Valve\Steamworks\EHTTPMethod.cs" />
+    <Compile Include="Valve\Steamworks\EHTTPStatusCode.cs" />
+    <Compile Include="Valve\Steamworks\EItemPreviewType.cs" />
+    <Compile Include="Valve\Steamworks\EItemState.cs" />
+    <Compile Include="Valve\Steamworks\EItemStatistic.cs" />
+    <Compile Include="Valve\Steamworks\EItemUpdateStatus.cs" />
+    <Compile Include="Valve\Steamworks\ELaunchOptionType.cs" />
+    <Compile Include="Valve\Steamworks\ELeaderboardDataRequest.cs" />
+    <Compile Include="Valve\Steamworks\ELeaderboardDisplayType.cs" />
+    <Compile Include="Valve\Steamworks\ELeaderboardSortMethod.cs" />
+    <Compile Include="Valve\Steamworks\ELeaderboardUploadScoreMethod.cs" />
+    <Compile Include="Valve\Steamworks\ELobbyComparison.cs" />
+    <Compile Include="Valve\Steamworks\ELobbyDistanceFilter.cs" />
+    <Compile Include="Valve\Steamworks\ELobbyType.cs" />
+    <Compile Include="Valve\Steamworks\EMarketingMessageFlags.cs" />
+    <Compile Include="Valve\Steamworks\EMatchMakingServerResponse.cs" />
+    <Compile Include="Valve\Steamworks\EMouseCursor.cs" />
+    <Compile Include="Valve\Steamworks\EncryptedAppTicketResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\ENotificationPosition.cs" />
+    <Compile Include="Valve\Steamworks\EOverlayToStoreFlag.cs" />
+    <Compile Include="Valve\Steamworks\EP2PSend.cs" />
+    <Compile Include="Valve\Steamworks\EP2PSessionError.cs" />
+    <Compile Include="Valve\Steamworks\EParentalFeature.cs" />
+    <Compile Include="Valve\Steamworks\EPersonaChange.cs" />
+    <Compile Include="Valve\Steamworks\EPersonaState.cs" />
+    <Compile Include="Valve\Steamworks\ERegisterActivationCodeResult.cs" />
+    <Compile Include="Valve\Steamworks\ERemoteStoragePlatform.cs" />
+    <Compile Include="Valve\Steamworks\ERemoteStoragePublishedFileVisibility.cs" />
+    <Compile Include="Valve\Steamworks\EResult.cs" />
+    <Compile Include="Valve\Steamworks\ESNetSocketConnectionType.cs" />
+    <Compile Include="Valve\Steamworks\ESNetSocketState.cs" />
+    <Compile Include="Valve\Steamworks\ESteamAPICallFailure.cs" />
+    <Compile Include="Valve\Steamworks\ESteamControllerLEDFlag.cs" />
+    <Compile Include="Valve\Steamworks\ESteamControllerPad.cs" />
+    <Compile Include="Valve\Steamworks\ESteamInputType.cs" />
+    <Compile Include="Valve\Steamworks\ESteamItemFlags.cs" />
+    <Compile Include="Valve\Steamworks\ESteamUserStatType.cs" />
+    <Compile Include="Valve\Steamworks\EUGCMatchingUGCType.cs" />
+    <Compile Include="Valve\Steamworks\EUGCQuery.cs" />
+    <Compile Include="Valve\Steamworks\EUGCReadAction.cs" />
+    <Compile Include="Valve\Steamworks\EUniverse.cs" />
+    <Compile Include="Valve\Steamworks\EUserHasLicenseForAppResult.cs" />
+    <Compile Include="Valve\Steamworks\EUserRestriction.cs" />
+    <Compile Include="Valve\Steamworks\EUserUGCList.cs" />
+    <Compile Include="Valve\Steamworks\EUserUGCListSortOrder.cs" />
+    <Compile Include="Valve\Steamworks\EVoiceResult.cs" />
+    <Compile Include="Valve\Steamworks\EVRHMDType.cs" />
+    <Compile Include="Valve\Steamworks\EVRScreenshotType.cs" />
+    <Compile Include="Valve\Steamworks\EWorkshopEnumerationType.cs" />
+    <Compile Include="Valve\Steamworks\EWorkshopFileAction.cs" />
+    <Compile Include="Valve\Steamworks\EWorkshopFileType.cs" />
+    <Compile Include="Valve\Steamworks\EWorkshopVideoProvider.cs" />
+    <Compile Include="Valve\Steamworks\EWorkshopVote.cs" />
+    <Compile Include="Valve\Steamworks\FavoritesListAccountsUpdated_t.cs" />
+    <Compile Include="Valve\Steamworks\FavoritesListChanged_t.cs" />
+    <Compile Include="Valve\Steamworks\FileDetailsResult_t.cs" />
+    <Compile Include="Valve\Steamworks\FriendGameInfo_t.cs" />
+    <Compile Include="Valve\Steamworks\FriendRichPresenceUpdate_t.cs" />
+    <Compile Include="Valve\Steamworks\FriendsEnumerateFollowingList_t.cs" />
+    <Compile Include="Valve\Steamworks\FriendSessionStateInfo_t.cs" />
+    <Compile Include="Valve\Steamworks\FriendsGetFollowerCount_t.cs" />
+    <Compile Include="Valve\Steamworks\FriendsIsFollowing_t.cs" />
+    <Compile Include="Valve\Steamworks\GameConnectedChatJoin_t.cs" />
+    <Compile Include="Valve\Steamworks\GameConnectedChatLeave_t.cs" />
+    <Compile Include="Valve\Steamworks\GameConnectedClanChatMsg_t.cs" />
+    <Compile Include="Valve\Steamworks\GameConnectedFriendChatMsg_t.cs" />
+    <Compile Include="Valve\Steamworks\GameID_t.cs" />
+    <Compile Include="Valve\Steamworks\GameLobbyJoinRequested_t.cs" />
+    <Compile Include="Valve\Steamworks\GameOverlayActivated_t.cs" />
+    <Compile Include="Valve\Steamworks\GamepadTextInputDismissed_t.cs" />
+    <Compile Include="Valve\Steamworks\GameRichPresenceJoinRequested_t.cs" />
+    <Compile Include="Valve\Steamworks\GameServerChangeRequested_t.cs" />
+    <Compile Include="Valve\Steamworks\gameserveritem_t.cs" />
+    <Compile Include="Valve\Steamworks\GameWebCallback_t.cs" />
+    <Compile Include="Valve\Steamworks\GetAppDependenciesResult_t.cs" />
+    <Compile Include="Valve\Steamworks\GetAuthSessionTicketResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\GetUserItemVoteResult_t.cs" />
+    <Compile Include="Valve\Steamworks\GlobalAchievementPercentagesReady_t.cs" />
+    <Compile Include="Valve\Steamworks\GlobalStatsReceived_t.cs" />
+    <Compile Include="Valve\Steamworks\GSClientAchievementStatus_t.cs" />
+    <Compile Include="Valve\Steamworks\GSClientApprove_t.cs" />
+    <Compile Include="Valve\Steamworks\GSClientDeny_t.cs" />
+    <Compile Include="Valve\Steamworks\GSClientGroupStatus_t.cs" />
+    <Compile Include="Valve\Steamworks\GSClientKick_t.cs" />
+    <Compile Include="Valve\Steamworks\GSGameplayStats_t.cs" />
+    <Compile Include="Valve\Steamworks\GSPolicyResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\GSReputation_t.cs" />
+    <Compile Include="Valve\Steamworks\GSStatsReceived_t.cs" />
+    <Compile Include="Valve\Steamworks\GSStatsStored_t.cs" />
+    <Compile Include="Valve\Steamworks\GSStatsUnloaded_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_BrowserReady_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_BrowserRestarted_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_CanGoBackAndForward_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_ChangedTitle_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_CloseBrowser_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_FileOpenDialog_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_FinishedRequest_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_HideToolTip_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_HorizontalScroll_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_JSAlert_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_JSConfirm_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_LinkAtPosition_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_NeedsPaint_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_NewWindow_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_OpenLinkInNewTab_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_SearchResults_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_SetCursor_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_ShowToolTip_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_StartRequest_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_StatusText_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_UpdateToolTip_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_URLChanged_t.cs" />
+    <Compile Include="Valve\Steamworks\HTML_VerticalScroll_t.cs" />
+    <Compile Include="Valve\Steamworks\HTTPRequestCompleted_t.cs" />
+    <Compile Include="Valve\Steamworks\HTTPRequestDataReceived_t.cs" />
+    <Compile Include="Valve\Steamworks\HTTPRequestHeadersReceived_t.cs" />
+    <Compile Include="Valve\Steamworks\ISteamAppList.cs" />
+    <Compile Include="Valve\Steamworks\ISteamApps.cs" />
+    <Compile Include="Valve\Steamworks\ISteamClient.cs" />
+    <Compile Include="Valve\Steamworks\ISteamController.cs" />
+    <Compile Include="Valve\Steamworks\ISteamFriends.cs" />
+    <Compile Include="Valve\Steamworks\ISteamGameServer.cs" />
+    <Compile Include="Valve\Steamworks\ISteamGameServerStats.cs" />
+    <Compile Include="Valve\Steamworks\ISteamHTMLSurface.cs" />
+    <Compile Include="Valve\Steamworks\ISteamHTTP.cs" />
+    <Compile Include="Valve\Steamworks\ISteamInventory.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMatchmaking.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMatchmakingPingResponse.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMatchmakingPlayersResponse.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMatchmakingRulesResponse.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMatchmakingServerListResponse.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMatchmakingServers.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMusic.cs" />
+    <Compile Include="Valve\Steamworks\ISteamMusicRemote.cs" />
+    <Compile Include="Valve\Steamworks\ISteamNetworking.cs" />
+    <Compile Include="Valve\Steamworks\ISteamParentalSettings.cs" />
+    <Compile Include="Valve\Steamworks\ISteamRemoteStorage.cs" />
+    <Compile Include="Valve\Steamworks\ISteamScreenshots.cs" />
+    <Compile Include="Valve\Steamworks\ISteamUGC.cs" />
+    <Compile Include="Valve\Steamworks\ISteamUser.cs" />
+    <Compile Include="Valve\Steamworks\ISteamUserStats.cs" />
+    <Compile Include="Valve\Steamworks\ISteamUtils.cs" />
+    <Compile Include="Valve\Steamworks\ISteamVideo.cs" />
+    <Compile Include="Valve\Steamworks\JoinClanChatRoomCompletionResult_t.cs" />
+    <Compile Include="Valve\Steamworks\LeaderboardEntry_t.cs" />
+    <Compile Include="Valve\Steamworks\LeaderboardFindResult_t.cs" />
+    <Compile Include="Valve\Steamworks\LeaderboardScoresDownloaded_t.cs" />
+    <Compile Include="Valve\Steamworks\LeaderboardScoreUploaded_t.cs" />
+    <Compile Include="Valve\Steamworks\LeaderboardUGCSet_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyChatMsg_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyChatUpdate_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyCreated_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyDataUpdate_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyEnter_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyGameCreated_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyInvite_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyKicked_t.cs" />
+    <Compile Include="Valve\Steamworks\LobbyMatchList_t.cs" />
+    <Compile Include="Valve\Steamworks\LowBatteryPower_t.cs" />
+    <Compile Include="Valve\Steamworks\MatchMakingKeyValuePair_t.cs" />
+    <Compile Include="Valve\Steamworks\MicroTxnAuthorizationResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\NumberOfCurrentPlayers_t.cs" />
+    <Compile Include="Valve\Steamworks\P2PSessionConnectFail_t.cs" />
+    <Compile Include="Valve\Steamworks\P2PSessionRequest_t.cs" />
+    <Compile Include="Valve\Steamworks\P2PSessionState_t.cs" />
+    <Compile Include="Valve\Steamworks\PersonaStateChange_t.cs" />
+    <Compile Include="Valve\Steamworks\PS3TrophiesInstalled_t.cs" />
+    <Compile Include="Valve\Steamworks\PSNGameBootInviteResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RegisterActivationCodeResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageAppSyncedClient_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageAppSyncedServer_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageAppSyncProgress_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageAppSyncStatusCheck_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageDeletePublishedFileResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageDownloadUGCResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageEnumeratePublishedFilesByUserActionResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageEnumerateUserPublishedFilesResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageEnumerateUserSharedWorkshopFilesResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageEnumerateUserSubscribedFilesResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageEnumerateWorkshopFilesResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageFileReadAsyncComplete_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageFileShareResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageFileWriteAsyncComplete_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageGetPublishedFileDetailsResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageGetPublishedItemVoteDetailsResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStoragePublishedFileDeleted_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStoragePublishedFileSubscribed_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStoragePublishedFileUnsubscribed_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStoragePublishedFileUpdated_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStoragePublishFileProgress_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStoragePublishFileResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageSetUserPublishedFileActionResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageSubscribePublishedFileResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageUnsubscribePublishedFileResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageUpdatePublishedFileResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageUpdateUserPublishedItemVoteResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoteStorageUserVoteDetails_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoveAppDependencyResult_t.cs" />
+    <Compile Include="Valve\Steamworks\RemoveUGCDependencyResult_t.cs" />
+    <Compile Include="Valve\Steamworks\ScreenshotReady_t.cs" />
+    <Compile Include="Valve\Steamworks\servernetadr_t.cs" />
+    <Compile Include="Valve\Steamworks\SetPersonaNameResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\SetUserItemVoteResult_t.cs" />
+    <Compile Include="Valve\Steamworks\SocketStatusCallback_t.cs" />
+    <Compile Include="Valve\Steamworks\StartPlaytimeTrackingResult_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamAPI.cs" />
+    <Compile Include="Valve\Steamworks\SteamAPICallCompleted_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamAPIInterop.cs" />
+    <Compile Include="Valve\Steamworks\SteamCallback_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamIDComponent_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamID_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamInventoryEligiblePromoItemDefIDs_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamInventoryFullUpdate_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamInventoryRequestPricesResult_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamInventoryResultReady_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamInventoryStartPurchaseResult_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamItemDetails_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamParamStringArray_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamServerConnectFailure_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamServersDisconnected_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamUGCDetails_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamUGCQueryCompleted_t.cs" />
+    <Compile Include="Valve\Steamworks\SteamUGCRequestUGCDetailsResult_t.cs" />
+    <Compile Include="Valve\Steamworks\StopPlaytimeTrackingResult_t.cs" />
+    <Compile Include="Valve\Steamworks\StoreAuthURLResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\SubmitItemUpdateResult_t.cs" />
+    <Compile Include="Valve\Steamworks\UserAchievementIconFetched_t.cs" />
+    <Compile Include="Valve\Steamworks\UserAchievementStored_t.cs" />
+    <Compile Include="Valve\Steamworks\UserFavoriteItemsListChanged_t.cs" />
+    <Compile Include="Valve\Steamworks\UserStatsReceived_t.cs" />
+    <Compile Include="Valve\Steamworks\UserStatsStored_t.cs" />
+    <Compile Include="Valve\Steamworks\UserStatsUnloaded_t.cs" />
+    <Compile Include="Valve\Steamworks\ValidateAuthTicketResponse_t.cs" />
+    <Compile Include="Valve\Steamworks\ValvePackingSentinel_t.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

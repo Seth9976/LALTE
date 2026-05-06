@@ -1,0 +1,21 @@
+﻿using System;
+
+namespace JetBrains.Annotations
+{
+	// Token: 0x020000C0 RID: 192
+	[BaseTypeRequired(typeof(Attribute))]
+	[AttributeUsage(4, AllowMultiple = true)]
+	public sealed class BaseTypeRequiredAttribute : Attribute
+	{
+		// Token: 0x06000351 RID: 849 RVA: 0x00005D39 File Offset: 0x00003F39
+		public BaseTypeRequiredAttribute([NotNull] Type baseType)
+		{
+			this.BaseType = baseType;
+		}
+
+		// Token: 0x17000086 RID: 134
+		// (get) Token: 0x06000352 RID: 850 RVA: 0x00005D4A File Offset: 0x00003F4A
+		[NotNull]
+		public Type BaseType { get; }
+	}
+}

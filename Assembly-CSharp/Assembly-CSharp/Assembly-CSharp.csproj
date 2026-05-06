@@ -1,0 +1,552 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{53F630EC-DC5D-4E86-9DC0-B07198BBDBF6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Rewired</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>..\..\..\Assembly-CSharp-firstpass.dll</HintPath>
+    </Reference>
+    <Reference Include="AstarPathfindingProject">
+      <HintPath>..\..\..\AstarPathfindingProject.dll</HintPath>
+    </Reference>
+    <Reference Include="Rewired_Core">
+      <HintPath>..\..\..\Rewired_Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Rewired_Windows">
+      <HintPath>..\..\..\Rewired_Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Rewired_Windows_Functions">
+      <HintPath>..\..\..\Rewired_Windows_Functions.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Postprocessing.Runtime">
+      <HintPath>..\..\..\Unity.Postprocessing.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\..\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\..\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>..\..\..\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>..\..\..\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>..\..\..\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>..\..\..\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>..\..\..\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\..\..\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\..\UnityEngine.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdventureGameCarLogic.cs" />
+    <Compile Include="AdventureGameCarMemoryLogic.cs" />
+    <Compile Include="AdventureGameCityLogic.cs" />
+    <Compile Include="AdventureGameCondition.cs" />
+    <Compile Include="AdventureGameConfig.cs" />
+    <Compile Include="AdventureGameCustomLogic.cs" />
+    <Compile Include="AdventureGameForestLogic.cs" />
+    <Compile Include="AdventureGameGasStationLogic.cs" />
+    <Compile Include="AdventureGameHotSpot.cs" />
+    <Compile Include="AdventureGameLogic.cs" />
+    <Compile Include="AdventureGameRenderMode.cs" />
+    <Compile Include="AdventureGameScenario.cs" />
+    <Compile Include="AdventureGameScene.cs" />
+    <Compile Include="ArmPuzzleLogic.cs" />
+    <Compile Include="AudioPreset.cs" />
+    <Compile Include="AudioTest.cs" />
+    <Compile Include="BlurPostEffect.cs" />
+    <Compile Include="BoltLockLogic.cs" />
+    <Compile Include="BootScreenPositionLocator.cs" />
+    <Compile Include="BootScript.cs" />
+    <Compile Include="BrickPuzzleSelector.cs" />
+    <Compile Include="BrickViewInScenePuzzle.cs" />
+    <Compile Include="CameraAutoShaderParams.cs" />
+    <Compile Include="CameraFacing.cs" />
+    <Compile Include="CameraGripMode.cs" />
+    <Compile Include="CameraGripParams.cs" />
+    <Compile Include="CameraProjectionType.cs" />
+    <Compile Include="CameraShakePreset.cs" />
+    <Compile Include="CarRadioConfig.cs" />
+    <Compile Include="CarRadioLogic.cs" />
+    <Compile Include="CatacombMazeLogic.cs" />
+    <Compile Include="CatacombsArrows.cs" />
+    <Compile Include="CCTVCameraProp.cs" />
+    <Compile Include="CCTVLogic.cs" />
+    <Compile Include="CharacterInputBase.cs" />
+    <Compile Include="CharacterVisualMode.cs" />
+    <Compile Include="ClipDistanceOverride.cs" />
+    <Compile Include="CommonSettingsComponent.cs" />
+    <Compile Include="ComputerConfig.cs" />
+    <Compile Include="ConsoleControllerLogic.cs" />
+    <Compile Include="ConsoleIssue01.cs" />
+    <Compile Include="ConsoleIssue02.cs" />
+    <Compile Include="ConsoleIssue03.cs" />
+    <Compile Include="ConsoleIssue04.cs" />
+    <Compile Include="ConsoleIssue05.cs" />
+    <Compile Include="ConsoleIssue06.cs" />
+    <Compile Include="ConsoleIssue07.cs" />
+    <Compile Include="ConsoleIssue08.cs" />
+    <Compile Include="ConsoleIssue09.cs" />
+    <Compile Include="ConsoleLogic.cs" />
+    <Compile Include="ContemplateConfig.cs" />
+    <Compile Include="ContemplateInteract.cs" />
+    <Compile Include="ContemplateLogic.cs" />
+    <Compile Include="CopyableAnimCurveAttribute.cs" />
+    <Compile Include="CPanelFlipLogic.cs" />
+    <Compile Include="CPanelGridLogic.cs" />
+    <Compile Include="CPanelNineLogic.cs" />
+    <Compile Include="CrystalBallLogic.cs" />
+    <Compile Include="CustomLabelAttribute.cs" />
+    <Compile Include="Cutscene.cs" />
+    <Compile Include="CutsceneAsset.cs" />
+    <Compile Include="CutsceneCamera.cs" />
+    <Compile Include="CutsceneClip.cs" />
+    <Compile Include="CutsceneEvent.cs" />
+    <Compile Include="CutsceneEventType.cs" />
+    <Compile Include="CutsceneHandler.cs" />
+    <Compile Include="CutsceneHelpers.cs" />
+    <Compile Include="CutsceneObject.cs" />
+    <Compile Include="CutsceneObjectScript.cs" />
+    <Compile Include="CutscenePath.cs" />
+    <Compile Include="CutscenePreviewer.cs" />
+    <Compile Include="CutsceneTrigger.cs" />
+    <Compile Include="CutsceneWrapper.cs" />
+    <Compile Include="Data\UserDataStore_PlayerPrefs.cs" />
+    <Compile Include="DistortionTextureGenerator.cs" />
+    <Compile Include="DocumentAsset.cs" />
+    <Compile Include="DocumentAssetRenderer.cs" />
+    <Compile Include="DocumentAssetRenderer_Internal.cs" />
+    <Compile Include="DocumentInteractGenerator.cs" />
+    <Compile Include="Door.cs" />
+    <Compile Include="ElementPanelLogic.cs" />
+    <Compile Include="ElementPanelMemory.cs" />
+    <Compile Include="Elevator.cs" />
+    <Compile Include="ElevatorConfig.cs" />
+    <Compile Include="ElevatorLogic.cs" />
+    <Compile Include="ElevatorPanel.cs" />
+    <Compile Include="EndingInputLogic.cs" />
+    <Compile Include="EyeLidHandler.cs" />
+    <Compile Include="FigurineTableLogic.cs" />
+    <Compile Include="FlightPedalsTemplate.cs" />
+    <Compile Include="FlightYokeTemplate.cs" />
+    <Compile Include="FogSettings.cs" />
+    <Compile Include="FPSCounter.cs" />
+    <Compile Include="FuzzyAchievementHandler.cs" />
+    <Compile Include="FuzzyGameState.cs" />
+    <Compile Include="FuzzyLogFile.cs" />
+    <Compile Include="FuzzyLogic.cs" />
+    <Compile Include="FuzzyLogicUI.cs" />
+    <Compile Include="FuzzyMap.cs" />
+    <Compile Include="FuzzyMapConfig.cs" />
+    <Compile Include="FuzzyMapLogic.cs" />
+    <Compile Include="FuzzyTransition.cs" />
+    <Compile Include="FuzzyTransitionCollection.cs" />
+    <Compile Include="GamepadTemplate.cs" />
+    <Compile Include="GameplaySettings.cs" />
+    <Compile Include="GameViewPostEffect.cs" />
+    <Compile Include="GatePanelLogic.cs" />
+    <Compile Include="GhostKeyLogic.cs" />
+    <Compile Include="GlobalShaderParams.cs" />
+    <Compile Include="GrandPianoLogic.cs" />
+    <Compile Include="GraveStoneLogic.cs" />
+    <Compile Include="GreekDoorLogic.cs" />
+    <Compile Include="HierarchyBatcher.cs" />
+    <Compile Include="HierarchyScrambler.cs" />
+    <Compile Include="HighlightModifier.cs" />
+    <Compile Include="HOTASTemplate.cs" />
+    <Compile Include="IActiveObject.cs" />
+    <Compile Include="IConsoleIssue.cs" />
+    <Compile Include="IFlightPedalsTemplate.cs" />
+    <Compile Include="IFlightYokeTemplate.cs" />
+    <Compile Include="IGamepadTemplate.cs" />
+    <Compile Include="IHOTASTemplate.cs" />
+    <Compile Include="IloMiloConfig.cs" />
+    <Compile Include="IloMiloGame.cs" />
+    <Compile Include="IloMiloLogic.cs" />
+    <Compile Include="IloMiloUtils.cs" />
+    <Compile Include="InlineEditableScriptableObjectAttribute.cs" />
+    <Compile Include="InputManager.cs" />
+    <Compile Include="InspectLogic.cs" />
+    <Compile Include="Integration\UnityUI\PlayerPointerEventData.cs" />
+    <Compile Include="Integration\UnityUI\PointerEventType.cs" />
+    <Compile Include="Integration\UnityUI\RewiredEventSystem.cs" />
+    <Compile Include="Integration\UnityUI\RewiredPointerInputModule.cs" />
+    <Compile Include="Integration\UnityUI\RewiredStandaloneInputModule.cs" />
+    <Compile Include="Interact.cs" />
+    <Compile Include="InteractDollarLocationAttribute.cs" />
+    <Compile Include="InteractFlagResponder.cs" />
+    <Compile Include="InteractGeneratorBase.cs" />
+    <Compile Include="InteractGeneratorPhoneBook.cs" />
+    <Compile Include="InteractHandler.cs" />
+    <Compile Include="InteractImageRenderer.cs" />
+    <Compile Include="InteractSharedSettings.cs" />
+    <Compile Include="InteractSubtitleCamera.cs" />
+    <Compile Include="Internal\ControllerTemplateFactory.cs" />
+    <Compile Include="InterrogationMusic.cs" />
+    <Compile Include="InventoryConfig.cs" />
+    <Compile Include="InventoryItem.cs" />
+    <Compile Include="InventoryItemResponder.cs" />
+    <Compile Include="InvertColorsPostEffect.cs" />
+    <Compile Include="IPuzzleViewLogic.cs" />
+    <Compile Include="IRacingWheelTemplate.cs" />
+    <Compile Include="IRoomPuzzleLogic.cs" />
+    <Compile Include="ISixDofControllerTemplate.cs" />
+    <Compile Include="ItemCollector.cs" />
+    <Compile Include="JournalPuzzleLogic.cs" />
+    <Compile Include="KeyCabinetPadLock.cs" />
+    <Compile Include="KeypadCompassLogic.cs" />
+    <Compile Include="LaserAim.cs" />
+    <Compile Include="LaserDetector.cs" />
+    <Compile Include="LatlePatchManager.cs" />
+    <Compile Include="LetterLockLogic.cs" />
+    <Compile Include="LevelConfig.cs" />
+    <Compile Include="LevelLocalizationTools.cs" />
+    <Compile Include="LookAroundProp.cs" />
+    <Compile Include="Lorelei.cs" />
+    <Compile Include="LoreleiAnimHandler.cs" />
+    <Compile Include="LoreleiBodyFunctions.cs" />
+    <Compile Include="LoreleiInput.cs" />
+    <Compile Include="LoreleiSettings.cs" />
+    <Compile Include="MagicPosterLogic.cs" />
+    <Compile Include="MannequinLogic.cs" />
+    <Compile Include="MapTubeLogic.cs" />
+    <Compile Include="MaterialProperties.cs" />
+    <Compile Include="MazeManConfig.cs" />
+    <Compile Include="MazeManLogic.cs" />
+    <Compile Include="MeshSprite.cs" />
+    <Compile Include="MiniGame.cs" />
+    <Compile Include="MiniGameCalculator.cs" />
+    <Compile Include="MiniGameCalculatorConfig.cs" />
+    <Compile Include="MiniGameMaze.cs" />
+    <Compile Include="MiniGameMazeConfig.cs" />
+    <Compile Include="MiniGameMazeMap.cs" />
+    <Compile Include="MiniGameMazeSection.cs" />
+    <Compile Include="MiniGameOS.cs" />
+    <Compile Include="MinigameOSConfig.cs" />
+    <Compile Include="MiniGameOSInstallHelper.cs" />
+    <Compile Include="MiniView.cs" />
+    <Compile Include="MiniViewCamera.cs" />
+    <Compile Include="MiniViewScreen.cs" />
+    <Compile Include="MinotaurStatueMemory.cs" />
+    <Compile Include="ModifierVolume.cs" />
+    <Compile Include="ModifierVolume_TransformTarget.cs" />
+    <Compile Include="MoveOnBeat.cs" />
+    <Compile Include="MultiMeshAlphaPrepassHandler.cs" />
+    <Compile Include="MultiMeshAlphaPrepassNode.cs" />
+    <Compile Include="MusicBoxLogic.cs" />
+    <Compile Include="MusicHandler.cs" />
+    <Compile Include="MusicPreset.cs" />
+    <Compile Include="NavMeshPolygon.cs" />
+    <Compile Include="NodeInteractFlagResponder.cs" />
+    <Compile Include="NodeInventoryItemResponder.cs" />
+    <Compile Include="NoDuplicationAttribute.cs" />
+    <Compile Include="NotebookConfig.cs" />
+    <Compile Include="NotebookEntry.cs" />
+    <Compile Include="NPC.cs" />
+    <Compile Include="NPCAnimHandler.cs" />
+    <Compile Include="Observer.cs" />
+    <Compile Include="OcclusionChecker.cs" />
+    <Compile Include="OCU3EndingConfig.cs" />
+    <Compile Include="OCU3EndingLogic.cs" />
+    <Compile Include="OCU3EndingMusic.cs" />
+    <Compile Include="OCU3RenzoMusic.cs" />
+    <Compile Include="OwlGirlStoryLogic.cs" />
+    <Compile Include="PadLockLogic.cs" />
+    <Compile Include="PBoxCameraNumberLogic.cs" />
+    <Compile Include="PBoxClockLogic.cs" />
+    <Compile Include="PBoxDecagonLogic.cs" />
+    <Compile Include="PBoxDiagonalLogic.cs" />
+    <Compile Include="PBoxKeypadLogic.cs" />
+    <Compile Include="PBoxOctagonLogic.cs" />
+    <Compile Include="PBoxProjectorLogic.cs" />
+    <Compile Include="PBoxSafeBoxAdditive.cs" />
+    <Compile Include="PBoxSafeBoxClock.cs" />
+    <Compile Include="PBoxSafeBoxDrawDigitLogic.cs" />
+    <Compile Include="PBoxSafeBoxMorseLogic.cs" />
+    <Compile Include="PBoxSafeBoxSizeLogic.cs" />
+    <Compile Include="PBoxSculptureLogic.cs" />
+    <Compile Include="PBoxSymbolLogic.cs" />
+    <Compile Include="PBoxTVChannelLogic.cs" />
+    <Compile Include="PBoxZoomLogic.cs" />
+    <Compile Include="PhoneBoothLogic.cs" />
+    <Compile Include="Phonograph.cs" />
+    <Compile Include="PhotographicMemoryItem.cs" />
+    <Compile Include="PixelSizeParticle.cs" />
+    <Compile Include="Platforms\Switch\NintendoSwitchInputManager.cs" />
+    <Compile Include="PointConnectTest.cs" />
+    <Compile Include="PointConnectUI.cs" />
+    <Compile Include="PopupEconomyConfig.cs" />
+    <Compile Include="PopupMessagesConfig.cs" />
+    <Compile Include="Poser.cs" />
+    <Compile Include="PoserHandler.cs" />
+    <Compile Include="PoserHierarchy.cs" />
+    <Compile Include="PoserProxy.cs" />
+    <Compile Include="PoserSettings.cs" />
+    <Compile Include="PoserSharedPool.cs" />
+    <Compile Include="PosterConfig.cs" />
+    <Compile Include="PosterPuzzle.cs" />
+    <Compile Include="PrecalculatedFall.cs" />
+    <Compile Include="PreviewAllTextsLogic.cs" />
+    <Compile Include="PrintKeyLogic.cs" />
+    <Compile Include="ProgressHandler.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PuzzleView.cs" />
+    <Compile Include="PuzzleViewLogicShared.cs" />
+    <Compile Include="QuizInputConfig.cs" />
+    <Compile Include="QuizInputLogic.cs" />
+    <Compile Include="RacingWheelTemplate.cs" />
+    <Compile Include="React.cs" />
+    <Compile Include="ReactAppliedValues.cs" />
+    <Compile Include="ReactHandler.cs" />
+    <Compile Include="ReactMaterialModifier.cs" />
+    <Compile Include="ReactPreset.cs" />
+    <Compile Include="RedCorridorPerformanceManager.cs" />
+    <Compile Include="RendererMaterialProperties.cs" />
+    <Compile Include="RendererMaterialPropertyBlockModifier.cs" />
+    <Compile Include="RenderModifierVolume.cs" />
+    <Compile Include="RenzoStatueLogic.cs" />
+    <Compile Include="RgbaAtlasGenerator.cs" />
+    <Compile Include="RomanPadLockLogic.cs" />
+    <Compile Include="RoomAudio.cs" />
+    <Compile Include="RoomCameraModifier.cs" />
+    <Compile Include="RoomCameraModifierData.cs" />
+    <Compile Include="RoomCameraZone.cs" />
+    <Compile Include="RoomCameraZoneBlendData.cs" />
+    <Compile Include="RoomCameraZoneData.cs" />
+    <Compile Include="RoomCameraZoneWallCollisionHandler.cs" />
+    <Compile Include="RoomCulling.cs" />
+    <Compile Include="RoomModifiersBase.cs" />
+    <Compile Include="RoomObjectBase.cs" />
+    <Compile Include="RoomObjectCollection.cs" />
+    <Compile Include="RoomParent.cs" />
+    <Compile Include="RoomPuzzleLogicShared.cs" />
+    <Compile Include="RoomWallParent.cs" />
+    <Compile Include="RoomWallPolygon.cs" />
+    <Compile Include="RotatingFloorTilePuzzle.cs" />
+    <Compile Include="RotationSculptureLogic.cs" />
+    <Compile Include="Rudi.cs" />
+    <Compile Include="RudiConfig.cs" />
+    <Compile Include="SaveGameObjectLookup.cs" />
+    <Compile Include="SaveHandler.cs" />
+    <Compile Include="SaveSlotsComponent.cs" />
+    <Compile Include="SceneProcessor.cs" />
+    <Compile Include="ScreenCaptureCfg.cs" />
+    <Compile Include="ScreenSpaceTextureProjectionLocker.cs" />
+    <Compile Include="SelectableGizmo.cs" />
+    <Compile Include="SelectableObject.cs" />
+    <Compile Include="SequencePuzzleLogic.cs" />
+    <Compile Include="SGAlignment.cs" />
+    <Compile Include="SGAlignmentHelper.cs" />
+    <Compile Include="SGAlignmentHorizontal.cs" />
+    <Compile Include="SGAlignmentVertical.cs" />
+    <Compile Include="SGAllowTransparentBatch.cs" />
+    <Compile Include="SGAngleHelpers.cs" />
+    <Compile Include="SGAnimatorStateHandler.cs" />
+    <Compile Include="SGAnimCurveUIType.cs" />
+    <Compile Include="SGAudioInPlay.cs" />
+    <Compile Include="SGAudioSettings.cs" />
+    <Compile Include="SGBatchBreaker.cs" />
+    <Compile Include="SGBitSet32.cs" />
+    <Compile Include="SGBitSet64.cs" />
+    <Compile Include="SGBitSetExtensions.cs" />
+    <Compile Include="SGBoundsCollection.cs" />
+    <Compile Include="SGClampFloatAttribute.cs" />
+    <Compile Include="SGClampIntAttribute.cs" />
+    <Compile Include="SGColorGradientCurveTexture.cs" />
+    <Compile Include="SGCommonLocalizedStrings.cs" />
+    <Compile Include="SGCsvDocument.cs" />
+    <Compile Include="SGCurrentRenderSettingsTracker.cs" />
+    <Compile Include="SGDampedFollowTransform.cs" />
+    <Compile Include="SGDampedSpringMotion.cs" />
+    <Compile Include="SGDedicatedAudioHandle.cs" />
+    <Compile Include="SGDeviceSpecific.cs" />
+    <Compile Include="SGEastAsianTextProcessing.cs" />
+    <Compile Include="SGEditorTextHandler.cs" />
+    <Compile Include="SGExtensionMethods.cs" />
+    <Compile Include="SGFreezeFrameManager.cs" />
+    <Compile Include="SGFW.cs" />
+    <Compile Include="SGFWDebug.cs" />
+    <Compile Include="SGGameAudio.cs" />
+    <Compile Include="SGGameCamera.cs" />
+    <Compile Include="SGGameEffect3D.cs" />
+    <Compile Include="SGGameEffectCameraInfo.cs" />
+    <Compile Include="SGGameEffectHandler.cs" />
+    <Compile Include="SGGameInput.cs" />
+    <Compile Include="SGGameLogic.cs" />
+    <Compile Include="SGGameObject.cs" />
+    <Compile Include="SGGameProfile.cs" />
+    <Compile Include="SGGameRumble.cs" />
+    <Compile Include="SGGameUI.cs" />
+    <Compile Include="SGGameView.cs" />
+    <Compile Include="SGGameViewConfig.cs" />
+    <Compile Include="SGGlobalRenderSettings.cs" />
+    <Compile Include="SGGlyph.cs" />
+    <Compile Include="SGGlyphCache.cs" />
+    <Compile Include="SGGlyphMesh.cs" />
+    <Compile Include="SGGlyphString.cs" />
+    <Compile Include="SGGradientCurveLightAttenuation.cs" />
+    <Compile Include="SGGradientCurveMinusOneToOne.cs" />
+    <Compile Include="SGGradientCurveTexture.cs" />
+    <Compile Include="SGGradientCurveTextureInterface.cs" />
+    <Compile Include="SGGradientOverlayCenterOverride.cs" />
+    <Compile Include="SGGyroInput.cs" />
+    <Compile Include="SGHelpers.cs" />
+    <Compile Include="SGHierarchyDeleteBreaker.cs" />
+    <Compile Include="SGIKHelpers.cs" />
+    <Compile Include="SGImageGlyph.cs" />
+    <Compile Include="SGLevelManager.cs" />
+    <Compile Include="SGLibraryMultiSelectAttribute.cs" />
+    <Compile Include="SGLineMesh.cs" />
+    <Compile Include="SGLineTools.cs" />
+    <Compile Include="SGLocalization.cs" />
+    <Compile Include="SGLocalizationCache.cs" />
+    <Compile Include="SGLocalizationConfig.cs" />
+    <Compile Include="SGLocalizedStringAttribute.cs" />
+    <Compile Include="SGLocalizedTextAreaAttribute.cs" />
+    <Compile Include="SGMenuNavigator.cs" />
+    <Compile Include="SGObjectPool.cs" />
+    <Compile Include="SGPlatform.cs" />
+    <Compile Include="SGPlatformServices.cs" />
+    <Compile Include="SGPooledList.cs" />
+    <Compile Include="SGRandomMinMax.cs" />
+    <Compile Include="SGRandomXorShift.cs" />
+    <Compile Include="SGReadOnlyAttribute.cs" />
+    <Compile Include="SGRenderDebug.cs" />
+    <Compile Include="SGRumblePreset.cs" />
+    <Compile Include="SGRuntimeBatchManager.cs" />
+    <Compile Include="SGScaledAnimationCurve.cs" />
+    <Compile Include="SGScopedTempList.cs" />
+    <Compile Include="SGScriptAudio.cs" />
+    <Compile Include="SGShaderParam.cs" />
+    <Compile Include="SGShaderParamColor.cs" />
+    <Compile Include="SGShaderParamColorHDR.cs" />
+    <Compile Include="SGShaderParamFloat.cs" />
+    <Compile Include="SGShaderParamFloatBool.cs" />
+    <Compile Include="SGShaderParamLerpValue.cs" />
+    <Compile Include="SGShaderParamTexture.cs" />
+    <Compile Include="SGShaderParamTilingOffset.cs" />
+    <Compile Include="SGShaderParamVector2.cs" />
+    <Compile Include="SGShaderParamVector3.cs" />
+    <Compile Include="SGShaderParamVector4.cs" />
+    <Compile Include="SGSilhouetteRenderer.cs" />
+    <Compile Include="SGSilhouetteRendererWithRoomSupport.cs" />
+    <Compile Include="SGSpecialGlyph.cs" />
+    <Compile Include="SGSprite.cs" />
+    <Compile Include="SGSpriteSheet.cs" />
+    <Compile Include="SGText.cs" />
+    <Compile Include="SGTextHandler.cs" />
+    <Compile Include="SGTextProcessing.cs" />
+    <Compile Include="SGText_Internal.cs" />
+    <Compile Include="SGTimeSpan.cs" />
+    <Compile Include="SGTransformAnimation.cs" />
+    <Compile Include="SGTransitionData.cs" />
+    <Compile Include="SGUniqueList.cs" />
+    <Compile Include="SGUser.cs" />
+    <Compile Include="SGVector2Helpers.cs" />
+    <Compile Include="SGVector3Helpers.cs" />
+    <Compile Include="SixDofControllerTemplate.cs" />
+    <Compile Include="SpaceParent.cs" />
+    <Compile Include="SplitConfig.cs" />
+    <Compile Include="SplitGame.cs" />
+    <Compile Include="SplitLogic.cs" />
+    <Compile Include="SplitUtils.cs" />
+    <Compile Include="StaticScreenSpaceUV.cs" />
+    <Compile Include="SteamPlatformServicesExtensions.cs" />
+    <Compile Include="StepSoundConfig.cs" />
+    <Compile Include="SubtitlePreset.cs" />
+    <Compile Include="SubTrackModifier.cs" />
+    <Compile Include="SuperComputerLogic.cs" />
+    <Compile Include="TextPreset.cs" />
+    <Compile Include="ToyCubeLogic.cs" />
+    <Compile Include="TransitionSettings.cs" />
+    <Compile Include="TriggerCondition.cs" />
+    <Compile Include="UIElement.cs" />
+    <Compile Include="UIElementsRenderer.cs" />
+    <Compile Include="UIElement_AdventureGame.cs" />
+    <Compile Include="UIElement_Computer.cs" />
+    <Compile Include="UIElement_ContemplateMain.cs" />
+    <Compile Include="UIElement_DocumentAssetRenderer.cs" />
+    <Compile Include="UIElement_EventTriggerInteract.cs" />
+    <Compile Include="UIElement_GameViewPuzzle.cs" />
+    <Compile Include="UIElement_InfoBackground.cs" />
+    <Compile Include="UIElement_IntegerScaledImage.cs" />
+    <Compile Include="UIElement_InteractScreen.cs" />
+    <Compile Include="UIElement_Inventory.cs" />
+    <Compile Include="UIElement_Map.cs" />
+    <Compile Include="UIElement_MenuSystem.cs" />
+    <Compile Include="UIElement_MenuSystem_AutoFillOptions.cs" />
+    <Compile Include="UIElement_MenuSystem_Config.cs" />
+    <Compile Include="UIElement_MenuSystem_MenuPage.cs" />
+    <Compile Include="UIElement_MiniViewAsAdventureGame.cs" />
+    <Compile Include="UIElement_Notebook.cs" />
+    <Compile Include="UIElement_OCU3Ending_CodeOverlay.cs" />
+    <Compile Include="UIElement_PhotographicMemory.cs" />
+    <Compile Include="UIElement_PopupBackground.cs" />
+    <Compile Include="UIElement_PopupEconomy.cs" />
+    <Compile Include="UIElement_PopupMessage.cs" />
+    <Compile Include="UIElement_QuizInput.cs" />
+    <Compile Include="UIElement_SGText.cs" />
+    <Compile Include="UIElement_WordInput.cs" />
+    <Compile Include="Utils\ExternalTools.cs" />
+    <Compile Include="VerticalPadLockLogic.cs" />
+    <Compile Include="VerticalRotatedPadLockLogic.cs" />
+    <Compile Include="WeekCylinderLogic.cs" />
+    <Compile Include="WordInputConfig.cs" />
+    <Compile Include="WordInputLogic.cs" />
+    <Compile Include="WrappedListAttribute.cs" />
+    <Compile Include="ZodiacLockLogic.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,16 @@
+﻿using System;
+
+namespace UnityEngine.Profiling.Memory.Experimental
+{
+	// Token: 0x0200027F RID: 639
+	public class MetaData
+	{
+		// Token: 0x0400091E RID: 2334
+		[NonSerialized]
+		public string content;
+
+		// Token: 0x0400091F RID: 2335
+		[NonSerialized]
+		public string platform;
+	}
+}
